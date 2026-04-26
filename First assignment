@@ -1,0 +1,5 @@
+const bunny = {
+    name: "Holly", //string
+    age: 7, //number
+    isHappy: true //boolean
+};
