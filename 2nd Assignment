@@ -1,0 +1,7 @@
+const bunnies = ["Lucy", "Leah", "Marlene", "Jenny", "Ted", "Rick" ];
+
+bunnies.push('Mario'); // Lucy, Leah, Marlene, Jenny, Ted, Rick, Mario
+
+bunnies.shift(); // Leah, Marlene, Jenny, Ted, Rick, Mario
+
+bunnies.unshift("Luigi"); // Luigi, Leah, Marlene, Jenny, Ted, Rick, Mario
