@@ -1,4 +1,4 @@
-const bunnies = ["Lucy", "Leah", "Marlene", "Jenny", "Ted", "Rick" ];
+const bunnies = ["Lucy", "Leah", "Marlene", "Jenny", "Ted", "Rick" ]; // Lucy, Leah, Marlene, Jenny, Ted, Rick
 
 bunnies.push('Mario'); // Lucy, Leah, Marlene, Jenny, Ted, Rick, Mario
 
